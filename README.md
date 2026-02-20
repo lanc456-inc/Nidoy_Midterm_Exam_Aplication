@@ -1,1 +1,1 @@
-# Nidoy_Midterm_Exam_Aplication
+# Nidoy_Midterm_Exam_Application
